@@ -1,0 +1,47 @@
+# Build folders
+Debug/
+Release/
+build/
+cmake-build*/
+
+# Object files
+*.o
+*.obj
+*.d
+
+# Executables
+*.elf
+*.axf
+*.out
+
+# Binary images
+*.bin
+*.hex
+
+# Maps and listings
+*.map
+*.list
+
+# Stack usage
+*.su
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+
+# GDB
+.gdb_history
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Compiler cache
+.cache/
